@@ -1,0 +1,73 @@
+/* General Page Setup */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Sky Blue Header */
+#game-header {
+    width: 100%;
+    background-color: #87CEEB;
+    /* Sky Blue */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Boxes for Timer, Target, and Score */
+.stat-item,
+.target-item {
+    background-color: #00008B;
+    /* Deep Blue */
+    color: white;
+    /* White Text */
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    min-width: 100px;
+    text-align: center;
+}
+
+/* Whitish Parent Container for Balls */
+#ball-container {
+    width: 90%;
+    max-width: 600px;
+    min-height: 400px;
+    background-color: #ffffff;
+    /* Whitish */
+    margin-top: 50px;
+    border-radius: 15px;
+    border: 5px solid #a09b9b;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+    gap: 15px;
+    justify-content: center;
+    align-content: flex-start;
+}
+
+/* Base Ball Style (Colors added by JS) */
+.ball {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.1s ease;
+    user-select: none;
+}
+
+.ball:hover {
+    transform: scale(1.05);
+}
